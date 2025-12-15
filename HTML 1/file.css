@@ -1,0 +1,170 @@
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 900px;
+    font-size: 27px;
+    background-color: #FBEAD6;
+    color: #FBEAD6;
+}
+.pip{
+    background-color: black;
+}
+.pop{
+    background-color: black;
+}
+header{
+    background-color: #FBEAD6;
+    color: #2C2C2C;
+}
+.dad{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 100px;
+}
+.son{
+    margin-top: 450px;
+}
+main{
+    background-color: #FBEAD6;
+    color: #2C2C2C;
+}
+.pepr{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fun{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    font-size: 30px;
+}
+.cart{
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    margin-top: 90px;
+}
+.star{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    margin-top: 120px;
+}
+.feb{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    font-size: 30px;
+}
+.time{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.star2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.adres{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.adres2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.star3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.food{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px; 
+}
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.img2p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 120px;
+    gap: 80px;
+}
+.items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 550px;
+}
+.fabrik{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+}
+.star4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+}
+.agenda{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.timemer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    gap: 200px;
+    margin-top: 60px;
+    margin-right: 520px;
+}
+.abb{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-left: 350px;
+}
+.timemer2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    gap: 200px;
+    margin-top: 60px;
+    margin-right: 340px; 
+}
+.abb2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-left: 480px;
+}
