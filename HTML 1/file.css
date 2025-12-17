@@ -31,7 +31,7 @@ main{
     background-color: #FBEAD6;
     color: #2C2C2C;
 }
-.pepr{
+.logo1{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -166,7 +166,7 @@ main{
     justify-content: center;
     align-items: center;
     font-size: 20px;
-    margin-left: 660px;
+    margin-left: 480px;
 }
 .timemer3{
     display: flex;
@@ -227,16 +227,39 @@ main{
 }
 footer{
     background-color: #7AA4AD;
+    color: #2C2C2C;
 }
-.logo{
+.logo2{
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 180px;
 }
-.socseti{
+.soc{
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-left: 1150px;
     gap: 15px;
-    margin-left: ;
+}
+.wow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 550px;
+    gap: 200px;
+}
+.waw{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px ;
+    margin-right: 580px;
+}
+.wew{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    margin-right: 650px;
 }
